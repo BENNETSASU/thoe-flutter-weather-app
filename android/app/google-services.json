@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "678841043527",
+    "project_id": "gmet-weather-application",
+    "storage_bucket": "gmet-weather-application.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:678841043527:android:57d8897f83a52e13bf7f62",
+        "android_client_info": {
+          "package_name": "com.example.gmet_weather_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDupShpy7I27tWGuvCI6L8KZA_Aykemc8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
